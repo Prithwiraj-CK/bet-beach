@@ -1,0 +1,11 @@
+node_modules
+dist
+server/data
+.env
+*.log
+.DS_Store
+.tools
+__pycache__/
+server/nakama/build
+# User-supplied Standard-licensed model derivatives: game runtime only, not public source assets.
+client/public/resort/licensed/

@@ -1,0 +1,117 @@
+{
+ "license": "CC0-1.0",
+ "sets": {
+  "paving": {
+   "source": "https://polyhaven.com/a/marble_01",
+   "tiers": {
+    "low": {
+     "albedo": {
+      "file": "paving-albedo-512-b181b468a9.webp",
+      "size": 512,
+      "bytes": 12996
+     },
+     "normal": {
+      "file": "paving-normal-512-7c35afec1b.webp",
+      "size": 512,
+      "bytes": 4238
+     },
+     "arm": {
+      "file": "paving-arm-512-28164517fc.webp",
+      "size": 512,
+      "bytes": 9600
+     }
+    },
+    "medium": {
+     "albedo": {
+      "file": "paving-albedo-1024-d982b71ad0.webp",
+      "size": 1024,
+      "bytes": 56404
+     },
+     "normal": {
+      "file": "paving-normal-1024-c72157cb29.webp",
+      "size": 1024,
+      "bytes": 11580
+     },
+     "arm": {
+      "file": "paving-arm-1024-49fc8ff1dd.webp",
+      "size": 1024,
+      "bytes": 29062
+     }
+    },
+    "high": {
+     "albedo": {
+      "file": "paving-albedo-2048-b2680ffd7f.webp",
+      "size": 2048,
+      "bytes": 255838
+     },
+     "normal": {
+      "file": "paving-normal-1024-c72157cb29.webp",
+      "size": 1024,
+      "bytes": 11580
+     },
+     "arm": {
+      "file": "paving-arm-1024-49fc8ff1dd.webp",
+      "size": 1024,
+      "bytes": 29062
+     }
+    }
+   }
+  },
+  "deck": {
+   "source": "https://polyhaven.com/a/weathered_brown_planks",
+   "tiers": {
+    "low": {
+     "albedo": {
+      "file": "deck-albedo-512-25099bc0e8.webp",
+      "size": 512,
+      "bytes": 53868
+     },
+     "normal": {
+      "file": "deck-normal-256-f27947406d.webp",
+      "size": 256,
+      "bytes": 4806
+     },
+     "arm": {
+      "file": "deck-arm-256-ee93813089.webp",
+      "size": 256,
+      "bytes": 11856
+     }
+    },
+    "medium": {
+     "albedo": {
+      "file": "deck-albedo-1024-02a5012358.webp",
+      "size": 1024,
+      "bytes": 216472
+     },
+     "normal": {
+      "file": "deck-normal-512-cad3b8c735.webp",
+      "size": 512,
+      "bytes": 36270
+     },
+     "arm": {
+      "file": "deck-arm-512-198d57faa0.webp",
+      "size": 512,
+      "bytes": 47890
+     }
+    },
+    "high": {
+     "albedo": {
+      "file": "deck-albedo-1024-02a5012358.webp",
+      "size": 1024,
+      "bytes": 216472
+     },
+     "normal": {
+      "file": "deck-normal-1024-71bf0e5699.webp",
+      "size": 1024,
+      "bytes": 227502
+     },
+     "arm": {
+      "file": "deck-arm-1024-a55f7f1ead.webp",
+      "size": 1024,
+      "bytes": 191974
+     }
+    }
+   }
+  }
+ }
+}

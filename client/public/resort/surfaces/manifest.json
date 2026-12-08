@@ -1,0 +1,70 @@
+{
+  "design": "Original fictional resort tile, upholstery and mosaic finishes",
+  "source": {
+    "file": "concrete-albedo.webp (build input, not included)",
+    "sha256": "272ba8742e7ca3c689dece37034511cb44dac421ec1b2acc1b1e439deeb0469e",
+    "asset": "concrete_layers_02",
+    "url": "https://polyhaven.com/a/concrete_layers_02",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license"
+  },
+  "assets": [
+    {
+      "file": "stone-albedo.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 3082,
+      "sha256": "f7ea3c0811dd257bc03b2d445a678223a417555a3743b88bc58a9b1bf54bce59"
+    },
+    {
+      "file": "stone-normal.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 3464,
+      "sha256": "51731c9a906152a0bc93ae87e8758c2732d70c4118ef6864845fecaf1d81c8fb"
+    },
+    {
+      "file": "stone-roughness.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 2394,
+      "sha256": "6b19037cd559c01fbc45d45e441dee9ec44d3ab8e8aa31f11502655e0baa2854"
+    },
+    {
+      "file": "linen-albedo.webp",
+      "width": 256,
+      "height": 256,
+      "bytes": 3370,
+      "sha256": "daca6436930692f1567e9f64950d9bd677d595b5d6616111ad61f0b83c7bfc45"
+    },
+    {
+      "file": "linen-normal.webp",
+      "width": 256,
+      "height": 256,
+      "bytes": 4316,
+      "sha256": "29af3b6c3b679038660713dc97f0489c126a2431606bfd0613a73e9af3ed25c4"
+    },
+    {
+      "file": "pool-albedo.webp",
+      "width": 256,
+      "height": 256,
+      "bytes": 3684,
+      "sha256": "edd444d397b07a6cd8904087c48a9a4b91842c0c0f964b68d6f8ae9b2b9522c2"
+    },
+    {
+      "file": "pool-normal.webp",
+      "width": 256,
+      "height": 256,
+      "bytes": 5844,
+      "sha256": "857b0242107d892aad7532591f84aaf0673c20006bc6674b644838bf4628e5c6"
+    },
+    {
+      "file": "pool-roughness.webp",
+      "width": 256,
+      "height": 256,
+      "bytes": 2826,
+      "sha256": "9265819b393d6231c6454b3e5a6d8ba00bd950076badc273b82c10a122d2f8c9"
+    }
+  ],
+  "totalBytes": 28980
+}

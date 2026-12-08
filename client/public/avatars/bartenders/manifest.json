@@ -1,0 +1,553 @@
+{
+  "assets": [
+    {
+      "kind": "anime",
+      "author": "lawlietrecluze (https://sketchfab.com/lawlietrecluze)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/anime-girl-hot-outfit-stylized-3d-character-b5cf9d2950f946ab867584f0c3e7cf79",
+      "title": "Anime Girl Hot Outfit | Stylized 3D Character",
+      "sourceFile": "anime_girl_hot_outfit__stylized_3d_character.glb",
+      "sourceBytes": 85372708,
+      "sourceSha256": "f0159bf6ac587dd1049d866e86a304b160be984e39c9a3be4e9c742add565204",
+      "changes": "Welded source tile boundaries before simplification; normalized to 1.70m; fitted and weighted a canonical humanoid skeleton; 20k/10k triangle LODs; capped maps at 1024px and encoded WebP. Original outfit, colors and source file retained. Idle and serving use existing game clips.",
+      "rig": {
+        "sourceSha256": "f0159bf6ac587dd1049d866e86a304b160be984e39c9a3be4e9c742add565204",
+        "sourceTriangles": 2000000,
+        "joinedBoundaryVertices": 74342,
+        "highTriangles": 20000,
+        "lowTriangles": 10000,
+        "bones": 17,
+        "sourceAnimations": 0,
+        "height": 1.7,
+        "unweighted": 0,
+        "landmarks": [
+          [
+            "hips",
+            [
+              0,
+              0,
+              0.88
+            ],
+            [
+              0,
+              0,
+              1.02
+            ],
+            null
+          ],
+          [
+            "spine",
+            [
+              0,
+              0,
+              1.02
+            ],
+            [
+              0,
+              0,
+              1.18
+            ],
+            "hips"
+          ],
+          [
+            "chest",
+            [
+              0,
+              0,
+              1.18
+            ],
+            [
+              0,
+              0,
+              1.36
+            ],
+            "spine"
+          ],
+          [
+            "neck",
+            [
+              0,
+              0,
+              1.36
+            ],
+            [
+              0,
+              0,
+              1.46
+            ],
+            "chest"
+          ],
+          [
+            "head",
+            [
+              0,
+              0,
+              1.46
+            ],
+            [
+              0,
+              0,
+              1.67
+            ],
+            "neck"
+          ],
+          [
+            "leftUpperArm",
+            [
+              0.17,
+              0,
+              1.34
+            ],
+            [
+              0.4,
+              0,
+              1.33
+            ],
+            "chest"
+          ],
+          [
+            "leftLowerArm",
+            [
+              0.4,
+              0,
+              1.33
+            ],
+            [
+              0.6,
+              0,
+              1.33
+            ],
+            "leftUpperArm"
+          ],
+          [
+            "leftHand",
+            [
+              0.6,
+              0,
+              1.33
+            ],
+            [
+              0.68,
+              0,
+              1.33
+            ],
+            "leftLowerArm"
+          ],
+          [
+            "leftUpperLeg",
+            [
+              0.095,
+              0,
+              0.88
+            ],
+            [
+              0.1,
+              0,
+              0.47
+            ],
+            "hips"
+          ],
+          [
+            "leftLowerLeg",
+            [
+              0.1,
+              0,
+              0.47
+            ],
+            [
+              0.1,
+              0,
+              0.075
+            ],
+            "leftUpperLeg"
+          ],
+          [
+            "leftFoot",
+            [
+              0.1,
+              0,
+              0.075
+            ],
+            [
+              0.1,
+              -0.13,
+              0.045
+            ],
+            "leftLowerLeg"
+          ],
+          [
+            "rightUpperArm",
+            [
+              -0.17,
+              0,
+              1.34
+            ],
+            [
+              -0.4,
+              0,
+              1.33
+            ],
+            "chest"
+          ],
+          [
+            "rightLowerArm",
+            [
+              -0.4,
+              0,
+              1.33
+            ],
+            [
+              -0.6,
+              0,
+              1.33
+            ],
+            "rightUpperArm"
+          ],
+          [
+            "rightHand",
+            [
+              -0.6,
+              0,
+              1.33
+            ],
+            [
+              -0.68,
+              0,
+              1.33
+            ],
+            "rightLowerArm"
+          ],
+          [
+            "rightUpperLeg",
+            [
+              -0.095,
+              0,
+              0.88
+            ],
+            [
+              -0.1,
+              0,
+              0.47
+            ],
+            "hips"
+          ],
+          [
+            "rightLowerLeg",
+            [
+              -0.1,
+              0,
+              0.47
+            ],
+            [
+              -0.1,
+              0,
+              0.075
+            ],
+            "rightUpperLeg"
+          ],
+          [
+            "rightFoot",
+            [
+              -0.1,
+              0,
+              0.075
+            ],
+            [
+              -0.1,
+              -0.13,
+              0.045
+            ],
+            "rightLowerLeg"
+          ]
+        ]
+      },
+      "files": [
+        {
+          "file": "bartender-anime.glb",
+          "bytes": 1030144,
+          "sha256": "b21fa6605e4be45275c62b1886a6d1c22cd3111640ae4c1ed65f09ed00269803"
+        },
+        {
+          "file": "bartender-anime-low.glb",
+          "bytes": 601324,
+          "sha256": "22ce9fc2b919b26fe44e3054288a9021273bc4a33d8b07ddc522b7ee876adedf"
+        }
+      ]
+    },
+    {
+      "kind": "woman",
+      "author": "lawlietrecluze (https://sketchfab.com/lawlietrecluze)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/stylized-women-full-body-t-pose-7100adc9b611495b9a56894cb253458c",
+      "title": "Stylized Women Full Body - T pose",
+      "sourceFile": "stylized_women_full_body_-_t_pose.glb",
+      "sourceBytes": 62693984,
+      "sourceSha256": "f34188e34f57d9daadf65a8c0eeace756df78105fa23db6c20e359fa39f0556c",
+      "changes": "Welded source tile boundaries before simplification; normalized to 1.70m; fitted and weighted a canonical humanoid skeleton; 20k/10k triangle LODs; capped maps at 1024px and encoded WebP. Original outfit, colors and source file retained. Idle and serving use existing game clips.",
+      "rig": {
+        "sourceSha256": "f34188e34f57d9daadf65a8c0eeace756df78105fa23db6c20e359fa39f0556c",
+        "sourceTriangles": 2000000,
+        "joinedBoundaryVertices": 66865,
+        "highTriangles": 20000,
+        "lowTriangles": 10000,
+        "bones": 17,
+        "sourceAnimations": 0,
+        "height": 1.7,
+        "unweighted": 0,
+        "landmarks": [
+          [
+            "hips",
+            [
+              0,
+              0,
+              0.88
+            ],
+            [
+              0,
+              0,
+              1.02
+            ],
+            null
+          ],
+          [
+            "spine",
+            [
+              0,
+              0,
+              1.02
+            ],
+            [
+              0,
+              0,
+              1.18
+            ],
+            "hips"
+          ],
+          [
+            "chest",
+            [
+              0,
+              0,
+              1.18
+            ],
+            [
+              0,
+              0,
+              1.36
+            ],
+            "spine"
+          ],
+          [
+            "neck",
+            [
+              0,
+              0,
+              1.36
+            ],
+            [
+              0,
+              0,
+              1.46
+            ],
+            "chest"
+          ],
+          [
+            "head",
+            [
+              0,
+              0,
+              1.46
+            ],
+            [
+              0,
+              0,
+              1.67
+            ],
+            "neck"
+          ],
+          [
+            "leftUpperArm",
+            [
+              0.17,
+              0,
+              1.34
+            ],
+            [
+              0.36,
+              0,
+              1.12
+            ],
+            "chest"
+          ],
+          [
+            "leftLowerArm",
+            [
+              0.36,
+              0,
+              1.12
+            ],
+            [
+              0.54,
+              0,
+              0.94
+            ],
+            "leftUpperArm"
+          ],
+          [
+            "leftHand",
+            [
+              0.54,
+              0,
+              0.94
+            ],
+            [
+              0.6,
+              0,
+              0.89
+            ],
+            "leftLowerArm"
+          ],
+          [
+            "leftUpperLeg",
+            [
+              0.095,
+              0,
+              0.88
+            ],
+            [
+              0.1,
+              0,
+              0.47
+            ],
+            "hips"
+          ],
+          [
+            "leftLowerLeg",
+            [
+              0.1,
+              0,
+              0.47
+            ],
+            [
+              0.1,
+              0,
+              0.075
+            ],
+            "leftUpperLeg"
+          ],
+          [
+            "leftFoot",
+            [
+              0.1,
+              0,
+              0.075
+            ],
+            [
+              0.1,
+              -0.13,
+              0.045
+            ],
+            "leftLowerLeg"
+          ],
+          [
+            "rightUpperArm",
+            [
+              -0.17,
+              0,
+              1.34
+            ],
+            [
+              -0.36,
+              0,
+              1.12
+            ],
+            "chest"
+          ],
+          [
+            "rightLowerArm",
+            [
+              -0.36,
+              0,
+              1.12
+            ],
+            [
+              -0.54,
+              0,
+              0.94
+            ],
+            "rightUpperArm"
+          ],
+          [
+            "rightHand",
+            [
+              -0.54,
+              0,
+              0.94
+            ],
+            [
+              -0.6,
+              0,
+              0.89
+            ],
+            "rightLowerArm"
+          ],
+          [
+            "rightUpperLeg",
+            [
+              -0.095,
+              0,
+              0.88
+            ],
+            [
+              -0.1,
+              0,
+              0.47
+            ],
+            "hips"
+          ],
+          [
+            "rightLowerLeg",
+            [
+              -0.1,
+              0,
+              0.47
+            ],
+            [
+              -0.1,
+              0,
+              0.075
+            ],
+            "rightUpperLeg"
+          ],
+          [
+            "rightFoot",
+            [
+              -0.1,
+              0,
+              0.075
+            ],
+            [
+              -0.1,
+              -0.13,
+              0.045
+            ],
+            "rightLowerLeg"
+          ]
+        ]
+      },
+      "files": [
+        {
+          "file": "bartender-woman.glb",
+          "bytes": 797772,
+          "sha256": "9b5f32293aa25c5fe635fc0c382d560193994e0279e77b1528fa6525663e62b5"
+        },
+        {
+          "file": "bartender-woman-low.glb",
+          "bytes": 451888,
+          "sha256": "c36cb221c93ea463dc10986b1d795b8a1df361b21c4e40bb7bc30ba47ebe1f01"
+        }
+      ]
+    }
+  ],
+  "licenceEvidence": "Embedded metadata of owner-supplied files; Sketchfab pages returned HTTP 403 during review."
+}

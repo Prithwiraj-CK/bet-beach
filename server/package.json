@@ -1,0 +1,32 @@
+{
+  "name": "@afterlife/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "bots": "tsx bots/loadtest.ts",
+    "e2e": "tsx bots/resort.e2e.ts",
+    "e2e:bar": "tsx bots/resort-bar.e2e.ts",
+    "e2e:stools": "tsx bots/custom-bar.e2e.ts",
+    "e2e:staff": "tsx bots/lagoon-staff.e2e.ts",
+    "e2e:loungers": "tsx bots/loungers.e2e.ts",
+    "e2e:resort-tv": "tsx bots/resort-tv.e2e.ts",
+    "e2e:crash": "tsx bots/crash.e2e.ts",
+    "e2e:social": "tsx bots/social.e2e.ts",
+    "e2e:calls": "tsx bots/calls.e2e.ts",
+    "e2e:edge": "tsx bots/edge.e2e.ts",
+    "e2e:trading": "tsx bots/trading.e2e.ts"
+  },
+  "dependencies": {
+    "@afterlife/shared": "*",
+    "@heroiclabs/nakama-js": "^2.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "esbuild": "^0.28.0",
+    "nakama-runtime": "github:heroiclabs/nakama-common",
+    "tsx": "^4.21.0"
+  }
+}

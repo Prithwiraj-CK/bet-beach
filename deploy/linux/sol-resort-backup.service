@@ -1,0 +1,14 @@
+[Unit]
+Description=Encrypted backup of the resort's data
+After=postgresql.service
+
+[Service]
+Type=oneshot
+User=resort
+Group=resort
+Environment=HOME=/opt/sol-resort/home
+ExecStart=/opt/sol-resort/tools/node/bin/node /opt/sol-resort/current/deploy/windows/backup.mjs --home /opt/sol-resort
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/opt/sol-resort
+PrivateTmp=true

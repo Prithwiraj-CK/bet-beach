@@ -1,0 +1,114 @@
+{
+ "plants": {
+  "royal": {
+   "file": "royal.glb",
+   "sha256": "347a91f6e692bb6639fc95ae5ecc8bc4f4df103031863addc54d20f7206eff9b",
+   "bytes": 901704,
+   "source": "https://sketchfab.com/3d-models/realistic-hd-royal-palm-325-3113aadb615e432f934ec5d3407d11ce",
+   "license": "CC BY 4.0",
+   "author": "PlantCatalog (https://sketchfab.com/PlantCatalog)",
+   "meshes": {
+    "near_foliage": {
+     "triangles": 14827,
+     "height": 17.001,
+     "radius": 5.402
+    },
+    "near_trunk": {
+     "triangles": 4401,
+     "height": 10.236,
+     "radius": 0.45
+    },
+    "far_foliage": {
+     "triangles": 3467,
+     "height": 16.938,
+     "radius": 5.364
+    },
+    "far_trunk": {
+     "triangles": 410,
+     "height": 10.042,
+     "radius": 0.45
+    }
+   }
+  },
+  "date": {
+   "file": "date.glb",
+   "sha256": "3c5dd3226f46065b4999754d47cc0749d0cf392adeac07177bd956661bebce3c",
+   "bytes": 454756,
+   "source": "https://sketchfab.com/3d-models/realistic-hd-canary-island-date-palm-3140-622ffb9dc2904166a1b6f58de6cee854",
+   "license": "CC BY 4.0",
+   "author": "PlantCatalog (https://sketchfab.com/PlantCatalog)",
+   "meshes": {
+    "near_foliage": {
+     "triangles": 10930,
+     "height": 2.158,
+     "radius": 1.643
+    },
+    "far_foliage": {
+     "triangles": 1746,
+     "height": 2.091,
+     "radius": 1.614
+    }
+   }
+  },
+  "shrub": {
+   "file": "shrub.glb",
+   "sha256": "8ea60d314eb65a4a7f465f5252568c3f78509d611793534010ee06fe9997f66f",
+   "bytes": 132728,
+   "source": "https://polyhaven.com/a/shrub_02",
+   "license": "CC0 1.0",
+   "author": "Poly Haven",
+   "meshes": {
+    "near_a": {
+     "triangles": 1100,
+     "height": 1.692,
+     "radius": 0.897
+    },
+    "far_a": {
+     "triangles": 244,
+     "height": 1.639,
+     "radius": 0.834
+    },
+    "near_b": {
+     "triangles": 820,
+     "height": 1.506,
+     "radius": 0.816
+    },
+    "far_b": {
+     "triangles": 180,
+     "height": 1.509,
+     "radius": 0.755
+    }
+   }
+  },
+  "cover": {
+   "file": "cover.glb",
+   "sha256": "603f075d0381d617d67d434bfb7ef4f1bfbeb40db3d6b0a7426e36ae24814bbf",
+   "bytes": 75916,
+   "source": "https://polyhaven.com/a/shrub_03",
+   "license": "CC0 1.0",
+   "author": "Poly Haven",
+   "meshes": {
+    "near_a": {
+     "triangles": 360,
+     "height": 0.403,
+     "radius": 0.115
+    },
+    "far_a": {
+     "triangles": 112,
+     "height": 0.381,
+     "radius": 0.106
+    },
+    "near_b": {
+     "triangles": 336,
+     "height": 0.351,
+     "radius": 0.105
+    },
+    "far_b": {
+     "triangles": 104,
+     "height": 0.334,
+     "radius": 0.108
+    }
+   }
+  }
+ }
+}

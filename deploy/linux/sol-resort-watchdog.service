@@ -1,0 +1,6 @@
+[Unit]
+Description=Restart the resort if its web page stops answering
+
+[Service]
+Type=oneshot
+ExecStart=/opt/sol-resort/watchdog.sh

@@ -1,0 +1,11 @@
+/* Demo or real money. */
+.account-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 10px 0; }
+.account-card { display: flex; flex-direction: column; gap: 8px; padding: 14px; border: 1px solid var(--line-strong); border-radius: 12px; background: rgba(255,255,255,.04); }
+.account-card h4 { margin: 0; font-size: 16px; }
+.account-card p { margin: 0; flex: 1; }
+.account-switch { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0; }
+.account-switch .btn[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+.account-switch .account-privy:not([aria-pressed="true"]) { border-color: var(--accent); }
+.account-dialog { max-width: min(480px, calc(100% - 24px)); pointer-events: auto; }
+.account-history { list-style: none; margin: 8px 0; padding: 0; display: grid; gap: 4px; }
+.account-history li { display: flex; justify-content: space-between; gap: 10px; }

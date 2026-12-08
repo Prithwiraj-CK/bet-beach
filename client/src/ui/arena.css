@@ -1,0 +1,76 @@
+.arenam-panel { width: min(720px, calc(100% - 24px)); overflow: auto; }
+.arenam-intro { margin: 4px 0 8px; }
+.arenam-tabs { flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.arenam-tabs .btn[aria-selected="true"], .arenam-tabs .btn[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+.arenam-panel input, .arenam-panel select { min-height: 44px; padding: 8px 10px; font: inherit; font-size: 16px; color: var(--text); background: var(--bg); border: 1px solid var(--line-strong); border-radius: 8px; min-width: 0; }
+.arenam-panel .notice { margin: 8px 0; padding: 10px 12px; border: 1px solid var(--line-strong); border-radius: 8px; background: rgba(255,255,255,.04); overflow-wrap: anywhere; }
+.arenam-panel .notice.warn, .arenam-panel .warn { color: var(--warn); border-color: rgba(240,179,106,.45); }
+.arenam-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.arenam-card { padding: 12px; border: 1px solid var(--line); border-radius: 10px; background: rgba(255,255,255,.02); }
+.arenam-card.phase-voting, .arenam-card.phase-proposed { border-color: rgba(240,179,106,.45); }
+.arenam-card-head { all: unset; cursor: pointer; display: flex; justify-content: space-between; gap: 10px; width: 100%; align-items: baseline; flex-wrap: wrap; }
+.arenam-card-head:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+.arenam-card-head .q { font-weight: 700; font-size: 16px; overflow-wrap: anywhere; }
+.arenam-phase { font-size: 12px; padding: 3px 8px; border-radius: 99px; border: 1px solid var(--line-strong); color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.arenam-odds { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.arenam-odds .yes { color: var(--ok); min-width: 76px; }
+.arenam-odds .no { color: #f08479; min-width: 76px; text-align: right; }
+.arenam-odds .bar { display: block; flex: 1; height: 10px; border-radius: 99px; background: rgba(240,132,121,.55); overflow: hidden; }
+.arenam-odds .bar span { display: block; height: 10px; background: var(--ok); border-radius: 99px 0 0 99px; transition: width .6s ease; }
+.arenam-facts { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 6px; }
+.arenam-facts .mine { color: var(--accent); }
+.arenam-actions { margin-top: 10px; border-top: 1px solid var(--line); padding-top: 8px; }
+.arenam-actions .row, .arenam-ask .row, .arenam-wallet .row { gap: 8px; flex-wrap: wrap; align-items: center; margin: 6px 0; }
+.arenam-actions .btn.yes, .arenam-ask .btn.yes { border-color: rgba(103,211,154,.6); color: var(--ok); }
+.arenam-actions .btn.no { border-color: rgba(240,132,121,.6); color: #f08479; }
+.arenam-actions .btn[aria-pressed="true"] { background: rgba(255,255,255,.1); }
+.arenam-actions input { flex: 1 1 200px; }
+.arenam-amount { display: flex; align-items: center; gap: 6px; }
+.arenam-amount input { width: 96px; flex: none !important; }
+.arenam-links { margin-top: 8px; }
+.arenam-links a { color: var(--accent); }
+.arenam-field { display: grid; gap: 4px; flex: 1 1 180px; margin: 6px 0; }
+.arenam-field > span:first-child { font-size: 13px; color: var(--muted); }
+.arenam-ended { margin-top: 12px; }
+.arenam-ended summary { cursor: pointer; color: var(--muted); margin-bottom: 8px; }
+.arenam-wallet dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 10px 0; }
+.arenam-wallet dt { color: var(--muted); }
+.arenam-wallet dd { margin: 0; overflow-wrap: anywhere; }
+.arenam-wallet a { color: var(--accent); }
+.arenam-open { position: absolute; bottom: 84px; left: 20px; pointer-events: auto; z-index: 4; }
+@media (max-width: 600px) { .arenam-open { bottom: auto; top: 140px; left: 12px; } .arenam-wallet dl { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .arenam-odds .bar span { transition: none; } }
+.arenam-leaders table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.arenam-leaders th, .arenam-leaders td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+.arenam-leaders th { color: var(--muted); font-weight: 600; font-size: 13px; }
+.arenam-leaders td.up { color: var(--ok); } .arenam-leaders td.down { color: #f08479; }
+.arenam-leaders a { color: var(--accent); }
+/* Call It Arena: the bar on a YES/NO side, the last-call banner and the win moment. */
+.arena-pad { position: absolute; left: 50%; bottom: 96px; transform: translateX(-50%); width: min(560px, calc(100% - 24px)); padding: 12px 14px; border-radius: 12px; background: rgba(6,20,18,.92); border: 2px solid var(--line-strong); pointer-events: auto; z-index: 5; color: var(--text); }
+.arena-pad p { margin: 4px 0; }
+.arena-pad-yes { border-color: rgba(103,211,154,.75); box-shadow: 0 0 24px rgba(103,211,154,.25); }
+.arena-pad-no { border-color: rgba(240,132,121,.75); box-shadow: 0 0 24px rgba(240,132,121,.25); }
+.arena-pad-q { font-weight: 700; font-size: 16px; overflow-wrap: anywhere; }
+.arena-pad .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 8px 0 4px; }
+.arena-pad .btn[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+.arena-go { flex: 1 1 180px; font-weight: 700; }
+.arena-go.yes { background: #2f9e6a; border-color: #67d39a; color: #fff; }
+.arena-go.no { background: #b8483d; border-color: #f08479; color: #fff; }
+.arena-lastcall { all: unset; box-sizing: border-box; cursor: pointer; position: absolute; top: 12px; left: 50%; transform: translateX(-50%); width: min(620px, calc(100% - 24px)); padding: 10px 14px; border-radius: 10px; background: #3a1410; border: 2px solid #f0b36a; color: #ffe7c2; display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; pointer-events: auto; z-index: 6; animation: arena-pulse 1s ease-in-out infinite; }
+.arena-lastcall b { color: #f0b36a; letter-spacing: .04em; font-variant-numeric: tabular-nums; }
+.arena-lastcall span:nth-of-type(1) { font-weight: 700; overflow-wrap: anywhere; }
+.arena-lastcall:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.arena-win { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; gap: 6px; background: radial-gradient(circle, rgba(10,40,30,.85), rgba(0,0,0,.55)); z-index: 30; pointer-events: auto; overflow: hidden; color: #fff; padding: 16px; }
+.arena-win p { margin: 0; }
+.arena-win-title { font-size: clamp(36px, 9vw, 84px); font-weight: 800; letter-spacing: .06em; color: #f5cf6b; text-shadow: 0 4px 30px rgba(245,207,107,.55); animation: arena-pop .5s cubic-bezier(.2,1.6,.4,1) both; }
+.arena-win-amount { font-size: clamp(22px, 5vw, 40px); font-weight: 700; color: #8ff0bd; font-variant-numeric: tabular-nums; }
+.arena-coins span { position: absolute; top: -30px; color: #f5cf6b; font-size: 22px; animation: arena-fall 2.2s linear infinite; }
+@keyframes arena-pulse { 50% { box-shadow: 0 0 0 6px rgba(240,179,106,.25); } }
+@keyframes arena-pop { from { transform: scale(.4); opacity: 0; } }
+@keyframes arena-fall { to { transform: translateY(110vh) rotate(540deg); } }
+@media (max-width: 600px) { .arena-pad { bottom: 150px; } .arena-lastcall { top: 64px; } }
+@media (prefers-reduced-motion: reduce) { .arena-lastcall, .arena-win-title, .arena-coins span { animation: none; } .arena-coins { display: none; } }
+.arena-locked { font-size: 18px; margin: 6px 0 !important; }
+.arena-pad-yes .arena-locked b { color: #67d39a; } .arena-pad-no .arena-locked b { color: #f08479; }
+.arena-share { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 10px; }
+.arena-share .btn { text-decoration: none; }

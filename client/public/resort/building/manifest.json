@@ -1,0 +1,75 @@
+{
+ "license": "CC0-1.0",
+ "sources": [
+  "https://polyhaven.com/a/clay_roof_tiles_02",
+  "https://polyhaven.com/a/white_plaster_02"
+ ],
+ "ground": {
+  "minX": -64,
+  "maxX": 64,
+  "minZ": -68,
+  "maxZ": 60
+ },
+ "files": {
+  "roof-low": {
+   "file": "roof-low.webp",
+   "size": 512,
+   "bytes": 56764,
+   "sha256": "bc9bd1d20ce203b0211e0479b517ad9ff2bf7edb28cd8773fdfeeced3c6ae8d9"
+  },
+  "roof-full": {
+   "file": "roof-full.webp",
+   "size": 1024,
+   "bytes": 190678,
+   "sha256": "9ef1add3812bb1545721cdd2f7c0ea788493b43165dd18bff0e4a8c2cd6d07ab"
+  },
+  "roof-normal-low": {
+   "file": "roof-normal-low.webp",
+   "size": 512,
+   "bytes": 77382,
+   "sha256": "224459355ed7c9a13b142f4c7b40323703dca344087ea0c3a93942ac9ed730b5"
+  },
+  "roof-normal-full": {
+   "file": "roof-normal-full.webp",
+   "size": 1024,
+   "bytes": 271330,
+   "sha256": "023da129593ee9fe7b4b11e0d0984eb773b002b47bd828be8680a331a9262de1"
+  },
+  "plaster-low": {
+   "file": "plaster-low.webp",
+   "size": 512,
+   "bytes": 36512,
+   "sha256": "75896bc039f2a82db1c598667cd56d78f1e8b6551c95ad79f23b1448150f85f3"
+  },
+  "plaster-full": {
+   "file": "plaster-full.webp",
+   "size": 1024,
+   "bytes": 252956,
+   "sha256": "b7b0026dbca478f45e0c4cca27cea31452c9b91a125c1b5759a6301333fc2f7b"
+  },
+  "plaster-normal-low": {
+   "file": "plaster-normal-low.webp",
+   "size": 512,
+   "bytes": 27878,
+   "sha256": "e0ff27c080e5a179f1b39d0fc14a63bd21f0621975af192fc1a5318937de1385"
+  },
+  "plaster-normal-full": {
+   "file": "plaster-normal-full.webp",
+   "size": 1024,
+   "bytes": 273756,
+   "sha256": "dd1b774fbab242edf8c36de2d2901019f61ad53b2cb0738f21e4492266d7c121"
+  },
+  "ground-shade-low": {
+   "file": "ground-shade-low.webp",
+   "size": 512,
+   "bytes": 7318,
+   "sha256": "57991b746b0fe3663b1de4e8e1c487a046f9ac476e661754504f923261cd2757"
+  },
+  "ground-shade-full": {
+   "file": "ground-shade-full.webp",
+   "size": 1024,
+   "bytes": 16176,
+   "sha256": "0a7b28d0e343b98098d89de34f1c2f570c1424b5b86bd52e7802af4abe9059ec"
+  }
+ }
+}

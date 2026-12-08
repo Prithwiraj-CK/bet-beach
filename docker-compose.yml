@@ -1,0 +1,41 @@
+# Backend for machines with Docker (not used on the original dev machine, which runs native binaries
+# via `npm run backend`). Build the runtime module first: `npm run build -w server`.
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: afterlife
+      POSTGRES_PASSWORD: localdb
+    volumes: [pgdata:/var/lib/postgresql/data]
+    ports: ["5432:5432"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 3s
+      retries: 20
+
+  nakama:
+    image: registry.heroiclabs.com/heroiclabs/nakama:3.42.0
+    depends_on:
+      postgres: { condition: service_healthy }
+    entrypoint:
+      - /bin/sh
+      - -ecx
+      - >
+        /nakama/nakama migrate up --database.address postgres:localdb@postgres:5432/afterlife &&
+        exec /nakama/nakama --config /nakama/data/config.yml --config /nakama/data/docker.yml
+        --database.address postgres:localdb@postgres:5432/afterlife
+        --runtime.path /nakama/data/modules
+        --console.password afterlife-dev
+    volumes:
+      - ./server/nakama/config.yml:/nakama/data/config.yml:ro
+      - ./server/nakama/docker.yml:/nakama/data/docker.yml:ro
+      - ./server/nakama/build:/nakama/data/modules:ro
+    ports: ["7349:7349", "7350:7350", "7351:7351"]
+
+  livekit:
+    image: livekit/livekit-server:v1.13
+    command: --dev --bind 0.0.0.0
+    ports: ["7880:7880", "7881:7881", "7882:7882/udp"]
+
+volumes:
+  pgdata: {}

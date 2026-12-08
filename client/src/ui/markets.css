@@ -1,0 +1,63 @@
+.markets-panel { width: min(720px, calc(100% - 24px)); overflow: auto; }
+.markets-intro { margin: 4px 0 8px; }
+.markets-tabs { flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.markets-tabs .btn[aria-selected="true"], .markets-tabs .btn[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+.markets-panel input, .markets-panel select { min-height: 44px; padding: 8px 10px; font: inherit; font-size: 16px; color: var(--text); background: var(--bg); border: 1px solid var(--line-strong); border-radius: 8px; min-width: 0; }
+.markets-panel .notice { margin: 8px 0; padding: 10px 12px; border: 1px solid var(--line-strong); border-radius: 8px; background: rgba(255,255,255,.04); overflow-wrap: anywhere; }
+.markets-panel .notice.warn, .markets-panel .warn { color: var(--warn); border-color: rgba(240,179,106,.45); }
+.markets-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.markets-card { padding: 12px; border: 1px solid var(--line); border-radius: 10px; background: rgba(255,255,255,.02); }
+.markets-card.phase-voting, .markets-card.phase-proposed { border-color: rgba(240,179,106,.45); }
+.markets-card-head { all: unset; cursor: pointer; display: flex; justify-content: space-between; gap: 10px; width: 100%; align-items: baseline; flex-wrap: wrap; }
+.markets-card-head:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+.markets-card-head .q { font-weight: 700; font-size: 16px; overflow-wrap: anywhere; }
+.markets-phase { font-size: 12px; padding: 3px 8px; border-radius: 99px; border: 1px solid var(--line-strong); color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.markets-odds { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.markets-odds .yes { color: var(--ok); min-width: 76px; }
+.markets-odds .no { color: #f08479; min-width: 76px; text-align: right; }
+.markets-odds .bar { display: block; flex: 1; height: 10px; border-radius: 99px; background: rgba(240,132,121,.55); overflow: hidden; }
+.markets-odds .bar span { display: block; height: 10px; background: var(--ok); border-radius: 99px 0 0 99px; transition: width .6s ease; }
+.markets-facts { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 6px; }
+.markets-facts .mine { color: var(--accent); }
+.markets-actions { margin-top: 10px; border-top: 1px solid var(--line); padding-top: 8px; }
+.markets-actions .row, .markets-ask .row, .markets-wallet .row { gap: 8px; flex-wrap: wrap; align-items: center; margin: 6px 0; }
+.markets-actions .btn.yes, .markets-ask .btn.yes { border-color: rgba(103,211,154,.6); color: var(--ok); }
+.markets-actions .btn.no { border-color: rgba(240,132,121,.6); color: #f08479; }
+.markets-actions .btn[aria-pressed="true"] { background: rgba(255,255,255,.1); }
+.markets-actions input { flex: 1 1 200px; }
+.markets-amount { display: flex; align-items: center; gap: 6px; }
+.markets-amount input { width: 96px; flex: none !important; }
+.markets-links { margin-top: 8px; }
+.markets-links a { color: var(--accent); }
+.markets-field { display: grid; gap: 4px; flex: 1 1 180px; margin: 6px 0; }
+.markets-field > span:first-child { font-size: 13px; color: var(--muted); }
+.markets-ended { margin-top: 12px; }
+.markets-ended summary { cursor: pointer; color: var(--muted); margin-bottom: 8px; }
+.markets-wallet dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 10px 0; }
+.markets-wallet dt { color: var(--muted); }
+.markets-wallet dd { margin: 0; overflow-wrap: anywhere; }
+.markets-wallet a { color: var(--accent); }
+.markets-open { position: absolute; top: 150px; left: 20px; pointer-events: auto; z-index: 4; }
+@media (max-width: 600px) { .markets-open { top: 140px; left: 12px; } .markets-wallet dl { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .markets-odds .bar span { transition: none; } }
+
+/* The Bookie Booth */
+.bookie { display: grid; gap: 10px; }
+.bookie-pitch h3, .bookie-board h3 { margin: 0 0 4px; font-size: 16px; }
+.bookie-pitch p { margin: 0; }
+.bookie .gain { color: var(--ok); }
+.bookie .loss { color: #f08479; }
+.bookie-me, .bookie-mine { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 6px 14px; margin: 8px 0 0; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: rgba(255,255,255,.03); }
+.bookie-me > div, .bookie-mine > div { min-width: 0; }
+.bookie dt { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.bookie dd { margin: 2px 0 0; font-weight: 700; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.bookie-facts { margin: 6px 0 0; }
+.bookie-in, .bookie-out { align-items: flex-end; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+.bookie-in .markets-field { flex: 1 1 140px; }
+.bookie-board ol { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 4px; }
+.bookie-board li { display: grid; grid-template-columns: 34px 1fr auto auto; gap: 8px; align-items: baseline; padding: 6px 8px; border-radius: 6px; font-variant-numeric: tabular-nums; }
+.bookie-board li.mine { background: rgba(255,255,255,.07); }
+.bookie-board .rank { color: var(--muted); }
+.bookie-board .who { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bookie-board .put { font-size: 12px; color: var(--muted); }
+@media (max-width: 520px) { .bookie-board li { grid-template-columns: 30px 1fr auto; } .bookie-board .put { display: none; } }

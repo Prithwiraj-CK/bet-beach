@@ -1,0 +1,40 @@
+{
+  "name": "afterlife",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "server",
+    "trading",
+    "client",
+    "markets"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n backend,module,client -c cyan,yellow,magenta \"node scripts/backend.mjs\" \"npm run watch -w server\" \"npm run dev -w client\"",
+    "backend": "node scripts/backend.mjs",
+    "build": "npm run build -w server && npm run build -w client",
+    "typecheck": "tsc -p shared --noEmit && tsc -p server --noEmit && tsc -p trading --noEmit && tsc -p markets --noEmit && tsc -p client --noEmit",
+    "test": "node --import tsx --test client/test/*.test.ts server/bots/*.test.ts trading/test/*.test.ts markets/test/*.test.ts deploy/test/*.test.ts",
+    "bundle:windows": "node deploy/make-bundle.mjs",
+    "e2e": "npm run e2e -w server",
+    "loadtest": "npm run bots -w server --",
+    "share": "node scripts/share.mjs",
+    "trading": "node --import tsx trading/src/main.ts",
+    "markets": "node --import tsx markets/src/main.ts",
+    "markets:setup": "node --import tsx markets/scripts/setup-devnet.ts",
+    "markets:smoke": "node --import tsx markets/scripts/smoke-devnet.ts"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "concurrently": "^9.2.0",
+    "draco3dgltf": "^1.5.9",
+    "typescript": "~5.9.0"
+  },
+  "description": "Bet Beach: a browser 3D multiplayer social island",
+  "overrides": {
+    "cross-spawn": "7.1.2",
+    "zod@^4": "4.6.7"
+  }
+}

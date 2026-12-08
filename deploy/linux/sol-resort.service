@@ -1,0 +1,32 @@
+[Unit]
+Description=Bet Beach (game server, trading desk, pool race, web page)
+After=network-online.target postgresql.service
+Wants=network-online.target postgresql.service
+
+[Service]
+Type=simple
+User=resort
+Group=resort
+WorkingDirectory=/opt/sol-resort/current
+Environment=HOME=/opt/sol-resort/home
+Environment=PATH=/opt/sol-resort/tools/node/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/opt/sol-resort/tools/node/bin/node /opt/sol-resort/current/deploy/windows/supervise.mjs --home /opt/sol-resort --release /opt/sol-resort/current
+Restart=always
+RestartSec=5
+TimeoutStopSec=30
+LimitNOFILE=65536
+# The game may write only inside its own folder, and may not gain privileges.
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/opt/sol-resort
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+
+[Install]
+WantedBy=multi-user.target

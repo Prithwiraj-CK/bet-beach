@@ -1,0 +1,18 @@
+/* The pool race betting panel. */
+.race-panel { position: absolute; right: 16px; bottom: 96px; width: min(430px, calc(100% - 32px)); padding: 12px 14px; border-radius: 6px; background: rgba(6,20,18,.92); border: 2px solid var(--line-strong); pointer-events: auto; z-index: 5; color: var(--text); text-align: left; }
+.race-panel p { margin: 4px 0; }
+.race-title { font-weight: 700; font-size: 16px; overflow-wrap: anywhere; }
+.race-row { display: grid; grid-template-columns: 14px 1fr auto auto; gap: 10px; align-items: center; margin: 6px 0; }
+.race-dot { width: 14px; height: 14px; border-radius: 50%; }
+.race-name, .race-odds { display: flex; flex-direction: column; line-height: 1.25; }
+.race-odds { text-align: right; }
+.race-amounts { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 8px 0 4px; }
+.race-amounts .btn[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+.race-account { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; justify-content: space-between; margin: 6px 0 2px; }
+.race-account > span { flex: 1; }
+.race-seed { font-size: 10px; word-break: break-all; }
+@media (max-width: 600px) { .race-panel { left: 50%; right: auto; transform: translateX(-50%); width: min(560px, calc(100% - 24px)); bottom: 150px; padding: 8px 10px; } .race-name .small { display: none; } }
+
+.race-mode { display: flex; gap: 6px; margin-bottom: 6px; }
+.race-confirm { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 8px 0; padding: 8px 10px; border: 1px solid rgba(240, 179, 106, 0.45); border-radius: 8px; }
+.race-confirm p { flex: 1 1 100%; margin: 0; }

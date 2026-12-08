@@ -1,0 +1,89 @@
+{
+  "provider": "Sketchfab",
+  "checked": "2026-11-25",
+  "note": "The ladder title/description says CC0, but its official license and download dialog list CC BY 4.0; attribution is retained.",
+  "assets": [
+    {
+      "title": "Wooden Lounge Chair Beach Sun Lounger",
+      "author": "Mickey-SaN",
+      "url": "https://sketchfab.com/3d-models/wooden-lounge-chair-beach-sun-lounger-f52ef3528230465cb28c640b1ee28de0",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "downloadMethod": "Official signed-in Sketchfab download dialog, 1K GLB",
+      "sourceBytes": 2700208,
+      "sourceSha256": "854c759717211a047078b3e41817860ddf4fdb3ae0a7fed73f51d10d7ab564ae",
+      "changes": "Grounded and scaled to the existing lounger hull, with source normals retained. Shared 512px WebP maps; high and simplified distance LODs.",
+      "files": [
+        {
+          "kind": "lounger",
+          "file": "lounger-7ff9c41903b9.glb",
+          "bytes": 537604,
+          "sha256": "7ff9c41903b934988081c3ad9b4d0bbc7417ec23a61208a6f62b24863ec7e600"
+        }
+      ]
+    },
+    {
+      "title": "Beach table",
+      "author": "Jayson Stauffer",
+      "url": "https://sketchfab.com/3d-models/beach-table-e559392994e04527b3f5ee35a8c3c418",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "downloadMethod": "Official signed-in Sketchfab download dialog, 1K GLB",
+      "sourceBytes": 3619076,
+      "sourceSha256": "b63716a4be77e03e3636cd141bce03202a3089cb2a4323aea9f15f15f8551eb3",
+      "changes": "Only the table and parasol components are used; the source chair is omitted. Table dimensions fit existing hulls. The parasol canopy is raised and flattened for headroom, with corrected normals. Shared 512px WebP maps; high and simplified distance LODs.",
+      "files": [
+        {
+          "kind": "table",
+          "file": "table-ce2772249afa.glb",
+          "bytes": 271152,
+          "sha256": "ce2772249afaaa16c9a19031146cc5ef792dcb4bbaf3d417bcc61572e46423db"
+        },
+        {
+          "kind": "parasol",
+          "file": "parasol-79934341ac78.glb",
+          "bytes": 287924,
+          "sha256": "79934341ac78b8e4db89f4ef1babeb7a03ea5a73b49cdbbab5a67811affdbabf"
+        }
+      ]
+    },
+    {
+      "title": "Garden Urn",
+      "author": "Lyskilde (longtail)",
+      "url": "https://sketchfab.com/3d-models/garden-urn-c0c7f5fa24704a23b0f3cbdd689b8176",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "downloadMethod": "Official signed-in Sketchfab download dialog, 1K GLB",
+      "sourceBytes": 4339440,
+      "sourceSha256": "b5d7f23351f00e67aae488d1f2e65b98e5f734011c6b1e0c408a90d6d4ae3068",
+      "changes": "Grounded and scaled to 1.25m; flowers use alpha-tested two-sided materials. Shared 512px WebP maps; high and simplified distance LODs.",
+      "files": [
+        {
+          "kind": "urn",
+          "file": "urn-75862e81f510.glb",
+          "bytes": 1085688,
+          "sha256": "75862e81f5107f9c0edebc1f34b0f65bdd629dff02f15850f50dba39baa69d93"
+        }
+      ]
+    },
+    {
+      "title": "CC0 - Pool Ladder 3",
+      "author": "plaggy",
+      "url": "https://sketchfab.com/3d-models/cc0-pool-ladder-3-43cbe4e6e68140e1ad202cf8a3e53650",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "downloadMethod": "Official signed-in Sketchfab download dialog, 1K GLB",
+      "sourceBytes": 1447348,
+      "sourceSha256": "3c9eea3c52e011d9abf912fefb625d6f4fbb72ef0e58c4b8a5f9a27bd6f953b5",
+      "changes": "Grounded and scaled to fit the existing pool edge. Shared 512px WebP maps; high and simplified distance LODs.",
+      "files": [
+        {
+          "kind": "ladder",
+          "file": "ladder-784281db6cb9.glb",
+          "bytes": 240344,
+          "sha256": "784281db6cb99af3415eadff086833c7c0b1ff646c1d41bf13a9e7621a81b3a1"
+        }
+      ]
+    }
+  ]
+}

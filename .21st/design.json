@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "project": {
+    "name": "afterlife",
+    "productType": "3D multiplayer resort with in-world trading terminals",
+    "stack": [
+      "React 19",
+      "React Three Fiber",
+      "Three.js",
+      "TypeScript"
+    ]
+  },
+  "sources": {
+    "tokens": [],
+    "components": [],
+    "assets": [],
+    "instructions": []
+  },
+  "design": {
+    "colorMode": "dark",
+    "colors": {
+      "background": "#0a1117",
+      "surface": "#111e26",
+      "text": "#e8eff3",
+      "muted": "#94a7b3",
+      "accent": "#b0db80",
+      "secondary": "#39b9dc"
+    },
+    "typography": {},
+    "spacing": {},
+    "radius": {},
+    "shadows": {},
+    "motion": {},
+    "density": "compact"
+  },
+  "components": {
+    "installed": [],
+    "preferredPrimitives": [],
+    "patterns": []
+  },
+  "constraints": {
+    "must": [],
+    "avoid": []
+  },
+  "decisions": [
+    {
+      "decision": "TV terminals use the supplied Jupiter and Kalshi references: dark surfaces, compact market grids, green/cyan actions, fixed header, and a scrollable body attached to the physical screen; preserve the player’s third-person view and keep public layouts independent of distance.",
+      "source": "Owner screenshots, 3 Dec 2026"
+    }
+  ],
+  "evidence": [],
+  "generatedAt": "2026-12-03T07:07:29.097Z"
+}

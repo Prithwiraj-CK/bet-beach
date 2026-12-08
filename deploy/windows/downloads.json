@@ -1,0 +1,64 @@
+{
+  "node": {
+    "version": "v24.23.0",
+    "url": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-x64.msi",
+    "file": "node-v24.23.0-x64.msi",
+    "sha256": "5e6c7258bab9ddd24238a9382baefc29367aa08ed95667e5221a0436f30489ad"
+  },
+  "nakama": {
+    "version": "v3.42.0",
+    "url": "https://github.com/heroiclabs/nakama/releases/download/v3.42.0/nakama-3.42.0-windows-amd64.tar.gz",
+    "file": "nakama-3.42.0-windows-amd64.tar.gz",
+    "sha256": "79384b422fd1991d3d83985684579ad046d904c143ebda784f35dfe3e14068ae"
+  },
+  "cloudflared": {
+    "version": "2026.12.0",
+    "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-windows-amd64.exe",
+    "file": "cloudflared-windows-amd64.exe",
+    "sha256": "d0e5ea55d46d0d28e5b55029f5a960b08751594634eb75e43652aeeb0082bcba"
+  },
+  "git": {
+    "version": "v2.56.1.windows.2",
+    "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/MinGit-2.56.1.2-64-bit.zip",
+    "file": "MinGit-2.56.1.2-64-bit.zip",
+    "sha256": "e9a9cad9be796c049d2bf709aadb728d85615011675b8e0c67548bda66f30d28"
+  },
+  "postgres": {
+    "version": "16.16-2",
+    "url": "https://get.enterprisedb.com/postgresql/postgresql-16.16-2-windows-x64.exe",
+    "file": "postgresql-16.16-2-windows-x64.exe",
+    "signer": "EnterpriseDB"
+  },
+  "vcredist": {
+    "version": "latest",
+    "url": "https://aka.ms/vs/17/release/vc_redist.x64.exe",
+    "file": "vc_redist.x64.exe",
+    "signer": "Microsoft Corporation"
+  },
+  "linux": {
+    "node": {
+      "version": "v24.23.0",
+      "url": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-x64.tar.xz",
+      "file": "node-v24.23.0-linux-x64.tar.xz",
+      "sha256": "2fc22187ff0f84142061112bb34fa8e1f5161172f0735b8aa98ba45917fa2369"
+    },
+    "nakama": {
+      "version": "v3.42.0",
+      "url": "https://github.com/heroiclabs/nakama/releases/download/v3.42.0/nakama-3.42.0-linux-amd64.tar.gz",
+      "file": "nakama-3.42.0-linux-amd64.tar.gz",
+      "sha256": "1c074baeb0a57bee0a89369b8acaf0cca32ae010924817c9a3dbc05a664a59c8"
+    },
+    "cloudflared": {
+      "version": "2026.12.0",
+      "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-linux-amd64",
+      "file": "cloudflared-linux-amd64",
+      "sha256": "55a73f40dfac9bee4a3bde83d8e8ff9364ba35816c4921adca949dc4fb9ba3ef"
+    },
+    "livekit": {
+      "version": "v1.13.11",
+      "url": "https://github.com/livekit/livekit/releases/download/v1.13.11/livekit_1.13.11_linux_amd64.tar.gz",
+      "file": "livekit_1.13.11_linux_amd64.tar.gz",
+      "sha256": "1e9ee90ca301e1842b2887fc77cb122759756a9c8aeb4334ee91de3325ec43fb"
+    }
+  }
+}

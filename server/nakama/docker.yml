@@ -1,0 +1,6 @@
+# Extra Nakama config used by docker-compose.yml (dev LiveKit key pair; replace for real deployments).
+runtime:
+  env:
+    - "LIVEKIT_URL=ws://localhost:7880"
+    - "LIVEKIT_API_KEY=devkey"
+    - "LIVEKIT_API_SECRET=secret"

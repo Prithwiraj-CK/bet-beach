@@ -1,0 +1,23 @@
+# Nakama development configuration. Production values come from environment/flags (see README).
+name: afterlife-dev
+logger:
+  level: INFO
+  stdout: true
+runtime:
+  # Keep the always-warm pool small when the server shares a laptop with the browser.
+  # The pool can grow for concurrent RPCs; this project has no Lua runtime modules.
+  js_min_count: 2
+  js_max_count: 4
+  lua_min_count: 0
+  js_entrypoint: index.js
+socket:
+  server_key: defaultkey
+  max_message_size_bytes: 16384
+session:
+  token_expiry_sec: 86400
+  refresh_token_expiry_sec: 2592000
+match:
+  input_queue_size: 256
+  call_queue_size: 256
+console:
+  username: admin

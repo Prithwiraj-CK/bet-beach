@@ -1,0 +1,5 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": { "lib": ["ES2022", "DOM"], "types": ["node"], "typeRoots": ["../node_modules/@types", "./node_modules/@types"], "noEmit": true, "moduleResolution": "Bundler" },
+  "include": ["src", "test", "scripts"]
+}

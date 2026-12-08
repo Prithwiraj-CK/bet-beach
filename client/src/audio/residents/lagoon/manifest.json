@@ -1,0 +1,59 @@
+{
+  "provider": "ElevenLabs",
+  "voice": "Sarah",
+  "voiceId": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "created": "2026-11-25",
+  "synthetic": true,
+  "description": "AI-generated dialogue for a fictional adult game bartender; generated with the game owner\u2019s authorization. No cloned voice.",
+  "lines": [
+    {
+      "id": "welcome",
+      "text": "What can I get you, sir?",
+      "file": "welcome.mp3",
+      "sha256": "ffd7761195bb33c0780340898c1a16ffd64325897958ed2dfccaee9b5f9cc4a5"
+    },
+    {
+      "id": "today",
+      "text": "How are you doing today, sir?",
+      "file": "today.mp3",
+      "sha256": "c9070883a41225c211d163130265e9707c9fa7aa1a0639e2cbf1654e09e09ec2"
+    },
+    {
+      "id": "ready",
+      "text": "Here you are, sir. Enjoy your drink.",
+      "file": "ready.mp3",
+      "sha256": "1194f7497b32d475bbba8ac12c4ce2b8500e80ab91de437a169454683e9f7373"
+    },
+    {
+      "id": "snack",
+      "text": "Here you are, sir. Enjoy your samosas.",
+      "file": "snack.mp3",
+      "sha256": "b293967ea4098900bfcc613ca9d91c81ad1a42a95e31b3860d7be2631a601e09"
+    },
+    {
+      "id": "meet",
+      "text": "Of course. Meet me at the right side of the bar.",
+      "file": "meet.mp3",
+      "sha256": "4c4ba2300785ba9fbd8c3fc4daf14763d9385adba2a0226ed5f828c4c678db73"
+    },
+    {
+      "id": "cheers",
+      "text": "Cheers, sir. Enjoy your stay.",
+      "file": "cheers.mp3",
+      "sha256": "5d6e49002abf83a3e33821cf3bc0c22746a3caf2d485dbb165b2b56ff32371f7"
+    },
+    {
+      "id": "recommend",
+      "text": "Try our lime and mint cooler, or a warm masala chai.",
+      "file": "recommend.mp3",
+      "sha256": "270b0e97c0139eb973dbbc31930589fdb17f193b72d25f5b890d4e7efdbb5799"
+    },
+    {
+      "id": "resort",
+      "text": "Both pools are open. Make yourself comfortable.",
+      "file": "resort.mp3",
+      "sha256": "93cee13ff6495a9a651481390295857e7be55e6a1e7f93a0116996be389e3178"
+    }
+  ]
+}

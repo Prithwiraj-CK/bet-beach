@@ -1,0 +1,24 @@
+{
+  "tradingEnabled": false,
+  "treasuryAddress": "",
+  "privyAppId": "",
+  "privyAppSecret": "",
+  "privySignerId": "",
+  "privySignerPrivateKey": "",
+  "privyPolicyId": "",
+  "signInSecret": "",
+  "solanaRpcUrl": "https://api.mainnet-beta.solana.com",
+  "jupiterApiKey": "",
+  "predictFeeBps": 10,
+  "perpsFeeBps": 5,
+  "extraPrograms": [],
+  "limits": {
+    "maxPositionSol": 5,
+    "maxDailySol": 20,
+    "maxTradeUsd": 250,
+    "maxDailyUsd": 1000,
+    "maxLeverage": 20,
+    "requestsPerMinute": 90,
+    "signsPerMinute": 6
+  }
+}
