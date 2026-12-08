@@ -5,6 +5,7 @@
 Trading and betting are usually done alone, in a tab. Bet Beach puts them in one island resort in your browser: you walk up to a screen, take a side, and the people next to you see it happen.
 
 - **Play:** [play.betbeach.online](https://play.betbeach.online). No email needed: choose **Try it as a guest · test money only**.
+- **Watch:** [pitch video](https://www.youtube.com/watch?v=FQNrRKEyYd0) and [how it works](https://www.youtube.com/watch?v=lhYQWM83MdM), about 90 seconds each. Some players in the videos are demo bots.
 - **Live numbers:** [play.betbeach.online/numbers.html](https://play.betbeach.online/numbers.html) shows players, rounds, volume and recent on-chain transactions.
 
 ## Try it
